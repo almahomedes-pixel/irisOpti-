@@ -1,0 +1,12 @@
+.gradle/
+build/
+app/build/
+local.properties
+.work-classes/
+*.iml
+.idea/
+
+*.apk
+build.log
+.kotlin/
+rust/iri_core/target/

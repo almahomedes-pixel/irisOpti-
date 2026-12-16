@@ -1,0 +1,7 @@
+-keep class io.sphynix.client.** { *; }
+-keep class com.mojang.** { *; }
+-keep class com.microsoft.** { *; }
+-keep class com.xbox.** { *; }
+-keep class com.google.androidgamesdk.** { *; }
+-keep class org.fmod.** { *; }
+-keepclasseswithmembernames class * { native <methods>; }
